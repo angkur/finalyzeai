@@ -23,6 +23,7 @@ export type Database = {
           session_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -51,6 +52,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           daily_limit?: number
@@ -81,6 +83,7 @@ export type Database = {
           session_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -110,6 +113,7 @@ export type Database = {
           message: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -137,6 +141,7 @@ export type Database = {
           metadata: Json | null
           role: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           conversation_id: string
@@ -171,6 +176,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -204,6 +210,7 @@ export type Database = {
           user_id: string | null
           word_count: number | null
         }
+        ComputedFields: never
         Insert: {
           chunk_index: number
           chunk_position?: string | null
@@ -265,6 +272,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           detected_analysis?: string | null
@@ -309,15 +317,16 @@ export type Database = {
           email: string
           id: string
           page_path: string | null
-          result_summary: Json
+          result_summary: NonNullable<Json>
           source: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
           id?: string
           page_path?: string | null
-          result_summary?: Json
+          result_summary?: NonNullable<Json>
           source: string
         }
         Update: {
@@ -325,7 +334,7 @@ export type Database = {
           email?: string
           id?: string
           page_path?: string | null
-          result_summary?: Json
+          result_summary?: NonNullable<Json>
           source?: string
         }
         Relationships: []
@@ -342,6 +351,7 @@ export type Database = {
           updated_at: string
           usage_count: number | null
         }
+        ComputedFields: never
         Insert: {
           answer: string
           created_at?: string
@@ -377,6 +387,7 @@ export type Database = {
           response: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           analysis_type: string
           created_at?: string
@@ -408,6 +419,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -437,6 +449,7 @@ export type Database = {
           updated_at: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           analysis_type: string
           created_at?: string
@@ -475,6 +488,7 @@ export type Database = {
           upload_limit_mb: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           daily_limit?: number
@@ -514,6 +528,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
